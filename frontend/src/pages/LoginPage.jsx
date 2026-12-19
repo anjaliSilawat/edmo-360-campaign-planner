@@ -68,7 +68,9 @@ export default function LoginPage({ onLogin }) {
         <button className="button primary">Log in</button>
 
         <div className="demo-users">
-          <p className="muted">Or try a demo user:</p>
+          <p className="muted">
+            There is no sign-up. Click a demo user to log in:
+          </p>
           {demoUsers.map((user) => (
             <button
               key={user.email}

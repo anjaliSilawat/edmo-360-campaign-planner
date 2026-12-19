@@ -8,7 +8,9 @@ The launch is simulated. Nothing is really sent or paid, and all data is fiction
 
 ## Try it
 
-The login page has a button for each demo user:
+The live app: https://edmo-360-campaign-planner-pi.vercel.app
+
+You don't need an account. The login page has a button for each demo user:
 
 | User | Role               | What happens                                                                |
 | ---- | ------------------ | --------------------------------------------------------------------------- |
