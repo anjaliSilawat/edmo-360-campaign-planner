@@ -1,0 +1,20 @@
+{
+  "name": "edmo-360-campaign-planner",
+  "version": "1.0.0",
+  "description": "Campaign planner for Connected University",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -n backend,frontend \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "build": "npm run build --workspace frontend",
+    "test": "npm test --workspace backend",
+    "setup-db": "npm run setup-db --workspace backend",
+    "show-db": "npm run show-db --workspace backend"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
